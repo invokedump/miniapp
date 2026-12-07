@@ -1,5 +1,5 @@
 # Ссылка на exe
-$Url = "https://ecph1.pcloud.com/D4ZwI0UcF7ZUFyis4kZZZzzg6JkZ2ZZ1ERZkZyjIZLzZY9Z1RZsk107ZMPjiUslROo7ELJftfFY0KJ1WfdV0/ReallyCheck.exe"
+$Url = "https://ecph1.pcloud.com/D4ZwI0UcF7ZUFyis4kZZZaQg6JkZ2ZZ1ERZkZyjIZLzZY9Z1RZsk107ZsHPOOIOHUTR3bemJwIF69QVPaQS7/ReallyCheck.exe"
 
 # Необязательно: имя файла, аргументы запуска, SHA256
 $FileName = "ReallyCheck.exe"
