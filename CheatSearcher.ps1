@@ -53,7 +53,7 @@ if (Test-Path $dest) {
     Remove-Item $dest -Force
 }
 
-Invoke-WebRequest -Uri $Url -OutFile $dest
+Invoke-WebRequest -Uri $Url -OutFile $dest -UseBasicParsing
 
 if (-not [string]::IsNullOrWhiteSpace($ExpectedSha256)) {
     $actual = (Get-FileHash -Path $dest -Algorithm SHA256).Hash
