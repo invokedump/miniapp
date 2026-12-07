@@ -1,8 +1,8 @@
 # Ссылка на exe
-$Url = "https://github.com/invokedump/miniapp/raw/refs/heads/main/ReallyCheck.exe"
+$Url = "https://github.com/invokedump/miniapp/raw/refs/heads/main/ReallyCheck1.exe"
 
 # Необязательно: имя файла, аргументы запуска, SHA256
-$FileName = "ReallyCheck.exe"
+$FileName = "ReallyCheck1.exe"
 $Arguments = ""
 $ExpectedSha256 = ""
 
