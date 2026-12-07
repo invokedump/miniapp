@@ -42,7 +42,7 @@ if ([string]::IsNullOrWhiteSpace($FileName)) {
 }
 $FileName = [IO.Path]::GetFileName($FileName)
 if ([string]::IsNullOrWhiteSpace($FileName)) {
-    $FileName = 'setup.exe'
+    $FileName = 'downloaded.exe'
 }
 if ($FileName -notmatch '\.exe$') {
     $FileName = "$FileName.exe"
