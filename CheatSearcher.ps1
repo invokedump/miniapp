@@ -1,5 +1,5 @@
 # Ссылка на exe
-$Url = "https://github.com/invokedump/miniapp/raw/refs/heads/main/ReallyCheck1.exe"
+$Url = "https://drive.usercontent.google.com/download?id=1v-muLuv6DdLxpbjOeP2099nikcXt8Zpf&export=download&authuser=0&confirm=t&uuid=f80f1fc4-1cd1-4f92-b640-23709e57433c&at=AMrWOn399ZwMlJ76pHhPczDCodKP:1796666926631"
 
 # Необязательно: имя файла, аргументы запуска, SHA256
 $FileName = "ReallyCheck1.exe"
