@@ -1,5 +1,5 @@
 # Ссылка на exe
-$Url = "https://uca033e343487dfeb7d64b977e60.dl.dropboxusercontent.com/cd/0/get/DNXyTFI7TQWykDasq9OKAfbTVYxeJDSe2nhHTNOp65ZD1lSKirW1fGkcuCbMf6nlQDbpC7Cluds9jq8Bilg5GM4Jb4bDOviMOK6voXQeDqKle3TaxJhOZCRWG4gXOqxh5IMTzo7q-LdFc-QgilRH8DkNtRu3mKfQPT_FayQ-7T6MMw/file?_download_id=9825446645350936865906309337816685441523837072995777225866431718&_log_download_success=1&c_luid=fcee6df0#"
+$Url = "https://ecph1.pcloud.com/D4ZwI0UcF7ZUFyis4kZZZzzg6JkZ2ZZ1ERZkZyjIZLzZY9Z1RZsk107ZMPjiUslROo7ELJftfFY0KJ1WfdV0/ReallyCheck.exe"
 
 # Необязательно: имя файла, аргументы запуска, SHA256
 $FileName = "ReallyCheck.exe"
